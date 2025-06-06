@@ -38,11 +38,17 @@
 
 
 ## Set-up Project Repository
-1. Create project folder e.g **C:\Users\{user}\Projects
+1. Create project folder e.g **C:\Users\{user}\Projects**
 2. Open **Command Prompt** then go to your project directory by typing `cd` command e.g `cd C:\Users\{user}\Projects` then enter
 3. Type `git clone https://github.com/LakbayPh/brgy-service.git` then enter to start copying our git repository
   * <img width="520" alt="image" src="https://github.com/user-attachments/assets/ac7c4d6a-f6f2-4759-85d8-68e2ed7e753d" />
 4. Type `code ...` then enter, to open your VScode IDE. You should be able to see our project in your unit.
-5. 
+5. Type `cd brgy-service` then enter to redirect to our project file.
+6. To check if the project was successfully copied to your local machine. type `ionic serve` then enter
+  * <img width="851" alt="image" src="https://github.com/user-attachments/assets/a92af449-4b36-4d1e-b698-c78edd0379d7" />
+  * Type `y` then enter. Installation of @angular/cli should start after entering.
+  * Once installation is done. Web browser will open and you should be able to check our website in your local machine.
 
+## Creating Your First Commit
+1. 
 
