@@ -24,4 +24,5 @@
 3. After download, you can verify it by typing `ionic --version`. It should print the Ionic version e.g **7.2.1**
 
 ## Set-up Project Repository
-1. Create project folder e.g
+1. Create project folder e.g **C:\Users\{user}\Projects\brgy-service**
+2.
