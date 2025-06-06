@@ -4,7 +4,7 @@
 3. [Download VScode](#download-vscode)
 4. [Download Ionic Module](#download-ionic-module)
 5. [Set-up Project Repository](#set-up-project-repisotory)
-
+6. [Creating Your First Commit](#creating-your-first-commit)
 
 ## Set-up Node.js
 1. Go to this website [Node.js - Download](https://nodejs.org/en/download)
@@ -35,20 +35,34 @@
 1. Open **Command Prompt**
 2. Type `npm i -g @ionic/cli` to download the Ionic module
 3. After download, you can verify it by typing `ionic --version`. It should print the Ionic version e.g **7.2.1**
+4. Type `npm install @angular/cli --global` then enter to start downloading additional module for our project.
 
 
 ## Set-up Project Repository
 1. Create project folder e.g **C:\Users\{user}\Projects**
 2. Open **Command Prompt** then go to your project directory by typing `cd` command e.g `cd C:\Users\{user}\Projects` then enter
 3. Type `git clone https://github.com/LakbayPh/brgy-service.git` then enter to start copying our git repository
-  * <img width="520" alt="image" src="https://github.com/user-attachments/assets/ac7c4d6a-f6f2-4759-85d8-68e2ed7e753d" />
+   * <img width="520" alt="image" src="https://github.com/user-attachments/assets/ac7c4d6a-f6f2-4759-85d8-68e2ed7e753d" />
 4. Type `code ...` then enter, to open your VScode IDE. You should be able to see our project in your unit.
 5. Type `cd brgy-service` then enter to redirect to our project file.
 6. To check if the project was successfully copied to your local machine. type `ionic serve` then enter
-  * <img width="851" alt="image" src="https://github.com/user-attachments/assets/a92af449-4b36-4d1e-b698-c78edd0379d7" />
-  * Type `y` then enter. Installation of @angular/cli should start after entering.
-  * Once installation is done. Web browser will open and you should be able to check our website in your local machine.
+   * <img width="851" alt="image" src="https://github.com/user-attachments/assets/a92af449-4b36-4d1e-b698-c78edd0379d7" />
+   * Type `y` then enter. Installation of @angular/cli should start after entering.
+   * Once installation is done. Web browser will open and you should be able to check our website in your local machine.
 
 ## Creating Your First Commit
-1. 
+1. Open **VScode*
+2. In **VScode** click `File> Open Folder..` or you can use shortcut `Ctrl+K > Ctrl+O`
+3. Select the project folder `brgy-service` under `C:\Users\{user}\Projects` directory, then click **select folder** button.
+4. Under **Git** side menu or `Ctrl + shift + G`, click more actions icons `... > Branch > Create Branch From...`
+   * ![image](https://github.com/user-attachments/assets/49586b82-a3e2-4f95-92cc-bedf233996e4)
+5. Select the `origin/develop/june` then enter your desired branch name e.g. `develop/june_first_commit`
+   * ![image](https://github.com/user-attachments/assets/733c2b33-168b-489d-a507-0164d7dd6aaa)
+6. To check if you successfully created your new branch. Go to **Git** side menu or `Ctrl + shift + G`, then beside **SOURCE CONTROL** click more actions `...`
+   * Make sure that { Repositories | Changes | Graph } are  all checked
+   * ![image](https://github.com/user-attachments/assets/84b41419-7603-4c7a-8392-ebbd6b29e330)
+   * You should be able to see your branch under **SOURCE CONTROL**
+   * <img width="345" alt="image" src="https://github.com/user-attachments/assets/f0aed370-97af-4518-8313-0785e277a510" />
+
+
 
