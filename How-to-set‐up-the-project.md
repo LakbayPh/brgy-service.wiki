@@ -82,4 +82,5 @@
 11. Click **Commit** button.
 12. Click **Sync Changes** button.
 
+### Congrats on your first contribution 🎊
 
