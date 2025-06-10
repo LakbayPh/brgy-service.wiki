@@ -2,9 +2,10 @@ All information about commands can be found in [Git](https://github.com/git-guid
 
 When starting new task.
 Always create branch from development branch. e.g. `develop/june`
->    git checkout -b develop/june_create_landing_page origin/develop/june
+>    git checkout -b eastly1997/developo_june_create_landing_page origin/develop/june
 
-**develop/june_create_landing_page** = your local branch<br>
+_note: kindly follow pattern $username/$branchname\_$task_<br>
+**eastly1997/develop_june_create_landing_page** = your local branch<br>
 **origin/develop/june** = remote branch<br>
 
 Make pulling remote changes as your habit to keep your local repository updated. <br>
